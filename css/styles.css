@@ -194,6 +194,38 @@ button {
   font-size: 0.95rem;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.lang-toggle:hover {
+  border-color: var(--line-strong);
+  color: var(--accent);
+}
+
+.lang-toggle .icon {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
 .nav-toggle {
   display: inline-flex;
   align-items: center;
@@ -447,7 +479,7 @@ button {
 .hero-stats dt {
   color: var(--text-muted);
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -525,7 +557,7 @@ button {
 .orbit-core-label {
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 0.58rem;
+  font-size: 0.7rem;
   letter-spacing: 0.18em;
 }
 
@@ -539,7 +571,7 @@ button {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
   color: var(--text-muted);
   font-family: var(--font-mono);
-  font-size: 0.6rem;
+  font-size: 0.7rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -583,7 +615,7 @@ button {
 .hero-status small {
   display: block;
   color: var(--text-muted);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   line-height: 1.35;
 }
 
@@ -606,7 +638,7 @@ button {
   gap: 0.7rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
-  font-size: 0.6rem;
+  font-size: 0.7rem;
   letter-spacing: 0.14em;
   text-decoration: none;
   text-transform: uppercase;
@@ -731,7 +763,7 @@ button {
 .featured-label {
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -781,7 +813,7 @@ button {
   background: rgba(7, 17, 31, 0.82);
   color: var(--text);
   font-family: var(--font-mono);
-  font-size: 0.58rem;
+  font-size: 0.7rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -897,7 +929,7 @@ button {
   gap: 1rem;
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 0.6rem;
+  font-size: 0.7rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -972,7 +1004,7 @@ button {
   margin: 0 0 1.5rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -1071,7 +1103,7 @@ button {
   background: rgba(7, 17, 31, 0.82);
   color: var(--text);
   font-family: var(--font-mono);
-  font-size: 0.55rem;
+  font-size: 0.7rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -1172,7 +1204,7 @@ button {
 .project-region {
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 0.58rem;
+  font-size: 0.7rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -1193,7 +1225,7 @@ button {
   margin-top: auto;
   padding-top: 0.7rem;
   color: var(--text-muted);
-  font-size: 0.66rem;
+  font-size: 0.7rem;
 }
 
 .card-meta::before {
@@ -1282,7 +1314,7 @@ button {
   margin-bottom: 0.9rem;
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
@@ -1375,7 +1407,7 @@ button {
   border-radius: 999px;
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 0.6rem;
+  font-size: 0.7rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
@@ -1384,7 +1416,7 @@ button {
   margin-top: 1.2rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
@@ -1542,7 +1574,7 @@ button {
 .goal-number {
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   letter-spacing: 0.12em;
 }
 
@@ -1810,15 +1842,17 @@ body.lightbox-open {
    Motion
    -------------------------------------------------------------------------- */
 
+/* Entrance uses the individual `translate` property so it does not clash
+   with hover effects that use `transform` on the same cards. */
 html.js .reveal {
   opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+  translate: 0 18px;
+  transition: opacity 0.7s var(--ease), translate 0.7s var(--ease);
 }
 
 html.js .reveal.is-visible {
   opacity: 1;
-  transform: none;
+  translate: none;
 }
 
 @keyframes spin {
@@ -2011,7 +2045,7 @@ html.js .reveal.is-visible {
 
   html.js .reveal {
     opacity: 1;
-    transform: none;
+    translate: none;
   }
 
   .hero-bg::before,

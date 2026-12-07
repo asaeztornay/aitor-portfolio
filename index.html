@@ -27,9 +27,10 @@
   <meta name="twitter:description" content="From industrial automation and robotics to web application development, cloud and software engineering.">
   <meta name="twitter:image" content="https://asaeztornay.github.io/aitor-portfolio/assets/img/og-cover.png">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261030">
+  <link rel="stylesheet" href="css/styles.css?v=20261207">
   <script>document.documentElement.classList.add('js');</script>
-  <script src="js/main.js?v=20261030" defer></script>
+  <script src="js/main.js?v=20261207" defer></script>
+  <script src="js/i18n.js?v=20261207" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -71,6 +72,10 @@
     <symbol id="icon-cloud" viewBox="0 0 24 24">
       <path d="M7 18a5 5 0 0 1-.5-9.975A6 6 0 0 1 18 9.5 4.25 4.25 0 0 1 17.75 18H7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
     </symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z" fill="none" stroke="currentColor" stroke-width="2"/>
+    </symbol>
   </svg>
 
   <header class="site-header">
@@ -79,10 +84,6 @@
         <span class="brand-mark" aria-hidden="true">AS</span>
         <span class="brand-text">Aitor Sáez Tornay</span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
-        <span>Menu</span>
-      </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <ul>
           <li><a href="#about">About</a></li>
@@ -95,6 +96,16 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <div class="header-actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language to Spanish" title="Switch language to Spanish">
+          <svg class="icon" aria-hidden="true"><use href="#icon-globe"></use></svg>
+          <span class="lang-code" aria-hidden="true">ES</span>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+          <span>Menu</span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -110,6 +121,7 @@
           <div class="hero-actions">
             <a class="btn btn-primary" href="#timeline">See the transition <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
             <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="assets/cv/Aitor_Saez_Tornay_Software_Development_CV_VF.pdf" download>Download CV (EN, PDF)</a>
           </div>
           <dl class="hero-stats">
             <div><dt>Experience</dt><dd>10+ years</dd></div>
@@ -789,7 +801,7 @@
     "@type": "Person",
     "name": "Aitor Sáez Tornay",
     "url": "https://asaeztornay.github.io/aitor-portfolio/",
-    "email": "mailto:asaeztornay@gmail.com",
+    "email": "asaeztornay@gmail.com",
     "jobTitle": "Web Application Development Student",
     "address": {
       "@type": "PostalAddress",

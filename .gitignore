@@ -1,5 +1,7 @@
 # Private source material — do not publish
 *.pdf
+!assets/cv/*.pdf
+DatosExtras/
 cv.txt
 prompOpenCode1.txt
 

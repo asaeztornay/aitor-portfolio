@@ -159,8 +159,11 @@
   reducedMotion.addEventListener('change', updateTimeline);
   onScroll();
 
+  let currentFilter = 'all';
+
   const applyFilter = (filter) => {
     let visibleCount = 0;
+    currentFilter = filter;
 
     projectGroups.forEach((group) => {
       const matches = filter === 'all' || group.dataset.projectGroup === filter;
@@ -173,7 +176,11 @@
     });
 
     if (filterStatus) {
-      filterStatus.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? 'project' : 'projects'}`;
+      const spanish = document.documentElement.lang === 'es';
+      const one = visibleCount === 1;
+      filterStatus.textContent = spanish
+        ? `Mostrando ${visibleCount} ${one ? 'proyecto' : 'proyectos'}`
+        : `Showing ${visibleCount} ${one ? 'project' : 'projects'}`;
     }
   };
 
@@ -182,6 +189,8 @@
   });
 
   if (filterButtons.length) applyFilter('all');
+
+  document.addEventListener('langchange', () => applyFilter(currentFilter));
 
   const closeLightbox = () => {
     if (lightbox && lightbox.open) lightbox.close();

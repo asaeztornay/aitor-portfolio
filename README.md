@@ -15,6 +15,7 @@ The site is plain HTML5, CSS and vanilla JavaScript. There is no framework, no b
 - AI-assisted development section
 - Current learning goals
 - Contact links for email, GitHub and LinkedIn
+- English / Spanish language switch (globe button in the header). The page follows the browser language on first visit; the choice is remembered in `localStorage`. Translations live in `js/i18n.js`, keyed by the English text in `index.html`. The filter counter and alt text are translated too.
 - Accessible mobile navigation, keyboard-operable lightbox, scroll reveal, active nav highlighting and a scroll-driven timeline
 - Reduced-motion support, visible focus styles and semantic landmarks
 
@@ -41,13 +42,15 @@ The site is plain HTML5, CSS and vanilla JavaScript. There is no framework, no b
 │           ├── networking-commissioning.jpg
 │           ├── portfolio-website.png
 │           └── programming-plc.jpg
-├── cv.txt
-├── Curriculum Vitae - Aitor Sáez Tornay (2).pdf
+├── cv/
+│   └── Aitor_Saez_Tornay_Software_Development_CV_VF.pdf   (published download)
+├── DatosExtras/                                            (private, ignored)
+├── cv.txt                                                  (private, ignored)
 ├── .gitignore
 └── README.md
 ```
 
-`cv.txt` is the extracted text used as the factual source. The CV PDF and `cv.txt` are not modified by the site. Both are listed in `.gitignore` so they are not published by accident.
+`cv.txt` is the extracted text used as the factual source. It stays private and is listed in `.gitignore`. The only CV published is `assets/cv/Aitor_Saez_Tornay_Software_Development_CV_VF.pdf`, which the site links for download. `DatosExtras/` (all other CVs, certificates, cover letters and notes) is ignored as a whole.
 
 ## Local preview
 
@@ -73,7 +76,7 @@ Opening `index.html` directly also works, but a local server is recommended so r
 
 ## Deploy to GitHub Pages
 
-1. The repository is already configured as `asaeztornay/aitor-portfolio`. Push this project to the `main` branch. The CV PDF, `cv.txt` and the local prompt file are listed in `.gitignore`; keep them private unless you intend to publish them.
+1. The repository is already configured as `asaeztornay/aitor-portfolio`. Push this project to the `main` branch. `cv.txt`, `DatosExtras/` and the local prompt file are listed in `.gitignore`; keep them private. The published CV lives in `assets/cv/` and is the only PDF the `.gitignore` re-includes.
 2. In the repository, open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select branch **main** and folder **/ (root)**.
@@ -135,8 +138,8 @@ Do not use stock photos. Do not add client names, dates, metrics or technical de
 - Unique title and meta description
 - Viewport and theme-color
 - Open Graph and Twitter card tags
-- Canonical placeholder
-- JSON-LD `Person` with name, email and an empty `sameAs` array
+- Canonical URL set to the GitHub Pages address
+- JSON-LD `Person` with name, email (plain address), location and `sameAs` links to GitHub and LinkedIn
 
 ## Known TODOs
 
