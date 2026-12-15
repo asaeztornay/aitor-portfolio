@@ -43,14 +43,15 @@ The site is plain HTML5, CSS and vanilla JavaScript. There is no framework, no b
 │           ├── portfolio-website.png
 │           └── programming-plc.jpg
 ├── cv/
-│   └── Aitor_Saez_Tornay_Dev_CV_VF.pdf   (published download)
+│   ├── Aitor_Saez_Tornay_Dev_CV_VF_EN.pdf   (published download, English)
+│   └── Aitor_Saez_Tornay_Dev_CV_VF_ES.pdf   (published download, Spanish)
 ├── DatosExtras/                                            (private, ignored)
 ├── cv.txt                                                  (private, ignored)
 ├── .gitignore
 └── README.md
 ```
 
-`cv.txt` is the extracted text used as the factual source. It stays private and is listed in `.gitignore`. The only CV published is `assets/cv/Aitor_Saez_Tornay_Dev_CV_VF.pdf`, which the site links for download. `DatosExtras/` (all other CVs, certificates, cover letters and notes) is ignored as a whole.
+`cv.txt` is the extracted text used as the factual source. It stays private and is listed in `.gitignore`. The only CV published is `assets/cv/Aitor_Saez_Tornay_Dev_CV_VF_EN.pdf` and `Aitor_Saez_Tornay_Dev_CV_VF_ES.pdf`, which the site links for download. `DatosExtras/` (all other CVs, certificates, cover letters and notes) is ignored as a whole.
 
 ## Local preview
 
